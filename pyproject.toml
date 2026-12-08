@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "field-photo-safe-upload"
+description = "Field Photo Safe Upload"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+field-photo-safe-upload = "field_photo_safe_upload:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["field_photo_safe_upload"]
